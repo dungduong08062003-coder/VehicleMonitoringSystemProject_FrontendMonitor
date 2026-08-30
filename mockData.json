@@ -1,0 +1,36 @@
+{
+  "users": [
+    { "user_id": 1, "name": "Admin User", "email": "admin@apvts.io", "role": "admin", "created_at": "2025-01-01T00:00:00Z" }
+  ],
+
+  "devices": [
+    { "device_id": 1, "name": "Truck Alpha",  "status": "on",  "last_seen": "2025-05-07T08:14:00Z" },
+    { "device_id": 2, "name": "Van Beta",     "status": "on",  "last_seen": "2025-05-07T08:09:00Z" },
+    { "device_id": 3, "name": "Sedan Gamma",  "status": "on",  "last_seen": "2025-05-07T08:11:00Z" },
+    { "device_id": 4, "name": "Truck Delta",  "status": "off", "last_seen": "2025-05-07T07:55:00Z" },
+    { "device_id": 5, "name": "Van Epsilon",  "status": "on",  "last_seen": "2025-05-07T08:16:00Z" },
+    { "device_id": 6, "name": "Sedan Zeta",   "status": "on",  "last_seen": "2025-05-07T08:07:00Z" }
+  ],
+
+  "device_data": [
+    { "device_data_id": 101, "device_id": 1, "timestamp": "2025-05-07T08:14:00Z", "gps_lat": 10.7769, "gps_lon": 106.7009, "status_device": "normal",         "image_url": "https://randomuser.me/api/portraits/men/32.jpg" },
+    { "device_data_id": 102, "device_id": 2, "timestamp": "2025-05-07T08:09:00Z", "gps_lat": 10.7825, "gps_lon": 106.6952, "status_device": "bad_road",       "image_url": "https://randomuser.me/api/portraits/women/45.jpg" },
+    { "device_data_id": 103, "device_id": 3, "timestamp": "2025-05-07T08:11:00Z", "gps_lat": 10.7701, "gps_lon": 106.7080, "status_device": "sudden_braking", "image_url": "https://randomuser.me/api/portraits/men/58.jpg" },
+    { "device_data_id": 104, "device_id": 4, "timestamp": "2025-05-07T07:55:00Z", "gps_lat": 10.7890, "gps_lon": 106.7130, "status_device": "accident",       "image_url": "https://randomuser.me/api/portraits/women/22.jpg" },
+    { "device_data_id": 105, "device_id": 5, "timestamp": "2025-05-07T08:16:00Z", "gps_lat": 10.7650, "gps_lon": 106.6880, "status_device": "normal",         "image_url": "https://randomuser.me/api/portraits/men/71.jpg" },
+    { "device_data_id": 106, "device_id": 6, "timestamp": "2025-05-07T08:07:00Z", "gps_lat": 10.7740, "gps_lon": 106.7200, "status_device": "bad_road",       "image_url": "https://randomuser.me/api/portraits/women/63.jpg" }
+  ],
+
+  "alerts": [
+    { "alert_id": 1, "device_id": 4, "timestamp": "2025-05-07T07:55:00Z", "alert_type": "accident",       "message": "Collision detected on Nguyen Van Linh Blvd.",     "user_id": 1, "status": "unread" },
+    { "alert_id": 2, "device_id": 3, "timestamp": "2025-05-07T08:11:00Z", "alert_type": "sudden_braking", "message": "Hard brake event on Dien Bien Phu St.",           "user_id": 1, "status": "unread" },
+    { "alert_id": 3, "device_id": 2, "timestamp": "2025-05-07T08:09:00Z", "alert_type": "bad_road",       "message": "Poor road surface reported near District 7.",     "user_id": 1, "status": "read"   },
+    { "alert_id": 4, "device_id": 6, "timestamp": "2025-05-07T08:07:00Z", "alert_type": "bad_road",       "message": "Rough road conditions on Vo Van Kiet Expressway.", "user_id": 1, "status": "read"   },
+    { "alert_id": 5, "device_id": 1, "timestamp": "2025-05-07T08:14:00Z", "alert_type": "normal",         "message": "Vehicle back to normal operation.",               "user_id": 1, "status": "read"   }
+  ],
+
+  "numberphone": [
+    { "phone_id": 1, "user_id": 1, "phone_number": "+84 901 234 567", "relation": "owner",    "created_at": "2025-01-01T00:00:00Z" },
+    { "phone_id": 2, "user_id": 1, "phone_number": "+84 912 345 678", "relation": "emergency", "created_at": "2025-01-01T00:00:00Z" }
+  ]
+}

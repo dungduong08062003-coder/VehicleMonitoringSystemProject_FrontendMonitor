@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Realtime Device Data</title>
+</head>
+<body>
+
+    <h1>Realtime Device Monitor</h1>
+
+    <div id="data"></div>
+
+    <script>
+
+        const socket = new WebSocket(
+            "ws://localhost:8000/ws"
+        );
+
+        socket.onopen = () => {
+            console.log("Connected");
+        };
+
+        socket.onmessage = (event) => {
+
+            const data = JSON.parse(
+                event.data
+            );
+
+            console.log(data);
+
+            document.getElementById("data").innerHTML =
+                `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+        };
+
+        socket.onclose = () => {
+            console.log("Disconnected");
+        };
+
+    </script>
+
+</body>
+</html>
